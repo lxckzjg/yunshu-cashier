@@ -1,0 +1,6 @@
+{
+  "latest": "1.2.14",
+  "notes": "1. 授权码发放后台新增使用统计：看多少客户还在用、用的哪个版本\n2. 后台新增版本与更新推送，客户机关于页会提示有新版本\n3. 关于页作者改为云舒经贸建国\n4. 授权规则：第一年免授权码，第二年起登录要授权码",
+  "quark": "https://pan.quark.cn/s/2817fe7ede9e?pwd=3Hwk",
+  "github": "https://github.com/lxckzjg/yunshu-cashier/releases"
+}
